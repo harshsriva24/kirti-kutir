@@ -1,0 +1,288 @@
+{
+ "view": [
+  980,
+  600
+ ],
+ "rooms": [
+  {
+   "id": "balcony",
+   "name": "",
+   "sub": "",
+   "x": 40,
+   "y": 130,
+   "w": 70,
+   "h": 350,
+   "sure": true,
+   "kind": "out"
+  },
+  {
+   "id": "midnight",
+   "name": "The Midnight Room",
+   "sub": "Room 3",
+   "x": 110,
+   "y": 130,
+   "w": 200,
+   "h": 175,
+   "sure": true
+  },
+  {
+   "id": "teal",
+   "name": "The Teal Room",
+   "sub": "Room 1",
+   "x": 110,
+   "y": 305,
+   "w": 200,
+   "h": 175,
+   "sure": true
+  },
+  {
+   "id": "bath-attached",
+   "name": "attached bath",
+   "sub": "Midnight Room only",
+   "x": 310,
+   "y": 70,
+   "w": 130,
+   "h": 100,
+   "sure": true
+  },
+  {
+   "id": "bath-common",
+   "name": "common bath",
+   "sub": "",
+   "x": 440,
+   "y": 70,
+   "w": 150,
+   "h": 100,
+   "sure": true
+  },
+  {
+   "id": "hall",
+   "name": "",
+   "sub": "",
+   "x": 310,
+   "y": 170,
+   "w": 400,
+   "h": 250,
+   "sure": true,
+   "kind": "hall"
+  },
+  {
+   "id": "lamp",
+   "name": "The Lamp Room",
+   "sub": "Room 2",
+   "x": 710,
+   "y": 230,
+   "w": 190,
+   "h": 200,
+   "sure": true
+  },
+  {
+   "id": "front-balcony",
+   "name": "",
+   "sub": "",
+   "x": 900,
+   "y": 230,
+   "w": 50,
+   "h": 200,
+   "sure": true,
+   "kind": "out"
+  },
+  {
+   "id": "kitchen",
+   "name": "kitchen",
+   "sub": "",
+   "x": 710,
+   "y": 430,
+   "w": 190,
+   "h": 100,
+   "sure": true
+  },
+  {
+   "id": "entry",
+   "name": "entry",
+   "sub": "",
+   "x": 600,
+   "y": 420,
+   "w": 110,
+   "h": 90,
+   "sure": false
+  }
+ ],
+ "doors": [
+  {
+   "a": "midnight",
+   "b": "balcony",
+   "line": [
+    110,
+    250,
+    110,
+    290
+   ],
+   "sure": true
+  },
+  {
+   "a": "teal",
+   "b": "balcony",
+   "line": [
+    110,
+    320,
+    110,
+    360
+   ],
+   "sure": true
+  },
+  {
+   "a": "midnight",
+   "b": "hall",
+   "line": [
+    310,
+    215,
+    310,
+    255
+   ],
+   "sure": true
+  },
+  {
+   "a": "teal",
+   "b": "hall",
+   "line": [
+    310,
+    345,
+    310,
+    385
+   ],
+   "sure": true
+  },
+  {
+   "a": "midnight",
+   "b": "bath-attached",
+   "line": [
+    310,
+    136,
+    310,
+    164
+   ],
+   "sure": true
+  },
+  {
+   "a": "lamp",
+   "b": "hall",
+   "line": [
+    710,
+    320,
+    710,
+    360
+   ],
+   "sure": true
+  },
+  {
+   "a": "lamp",
+   "b": "front-balcony",
+   "line": [
+    900,
+    290,
+    900,
+    330
+   ],
+   "sure": false
+  },
+  {
+   "a": "bath-common",
+   "b": "hall",
+   "line": [
+    548,
+    170,
+    582,
+    170
+   ],
+   "sure": false
+  },
+  {
+   "a": "entry",
+   "b": "hall",
+   "line": [
+    635,
+    420,
+    675,
+    420
+   ],
+   "sure": false
+  },
+  {
+   "a": "kitchen",
+   "b": "entry",
+   "line": [
+    710,
+    445,
+    710,
+    485
+   ],
+   "sure": false
+  }
+ ],
+ "stops": [
+  {
+   "n": 1,
+   "room": "entry",
+   "x": 628,
+   "y": 488,
+   "name": "Front door"
+  },
+  {
+   "n": 2,
+   "room": "hall",
+   "x": 445,
+   "y": 300,
+   "name": "Living hall"
+  },
+  {
+   "n": 3,
+   "room": "hall",
+   "x": 590,
+   "y": 215,
+   "name": "Dining corner and mandir"
+  },
+  {
+   "n": 4,
+   "room": "kitchen",
+   "x": 870,
+   "y": 505,
+   "name": "Kitchen"
+  },
+  {
+   "n": 5,
+   "room": "lamp",
+   "x": 870,
+   "y": 262,
+   "name": "The Lamp Room"
+  },
+  {
+   "n": 6,
+   "room": "midnight",
+   "x": 280,
+   "y": 160,
+   "name": "The Midnight Room"
+  },
+  {
+   "n": 7,
+   "room": "balcony",
+   "x": 75,
+   "y": 452,
+   "name": "Balcony"
+  },
+  {
+   "n": 8,
+   "room": "teal",
+   "x": 280,
+   "y": 450,
+   "name": "The Teal Room"
+  },
+  {
+   "n": 9,
+   "room": "bath-common",
+   "x": 462,
+   "y": 92,
+   "name": "Bathroom"
+  }
+ ]
+}

@@ -1,0 +1,2783 @@
+{
+ "photos": {
+  "hero-living-hall": {
+   "id": "hero-living-hall",
+   "section": "hero",
+   "alt": "The living hall at night: brown sofa set, glass coffee table, crystal chandelier and the backlit TV wall",
+   "w": 2160,
+   "h": 1350,
+   "ratio": 1.6,
+   "focus": "45% 55%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 400,
+     "avif": "/media/p/hero-living-hall-640.avif",
+     "webp": "/media/p/hero-living-hall-640.webp",
+     "avif_kb": 25,
+     "webp_kb": 36
+    },
+    {
+     "w": 1280,
+     "h": 800,
+     "avif": "/media/p/hero-living-hall-1280.avif",
+     "webp": "/media/p/hero-living-hall-1280.webp",
+     "avif_kb": 84,
+     "webp_kb": 122
+    },
+    {
+     "w": 1920,
+     "h": 1200,
+     "avif": "/media/p/hero-living-hall-1920.avif",
+     "webp": "/media/p/hero-living-hall-1920.webp",
+     "avif_kb": 185,
+     "webp_kb": 261
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDLsrgRy/LGJVUD/WJwcjJ/L1p+o3UkMkEsDIAz/wCqc7lHT17Vz1vbXFxMVRAzerNwR7itG304wzLHLCjD7zPu4x6YrC76M2supY067a5vPKmBKtKEO3jqCc/TIorYsLOGOzuGsoUEzcNuYgbeeQRzmitPapaXsZ+zb1sf/9k=",
+   "colour": "#605141"
+  },
+  "hero-teal-room": {
+   "id": "hero-teal-room",
+   "section": "room1",
+   "alt": "The Teal Room: double bed against teal wallpaper with gold motifs, wall lamps on, balcony door at the far end",
+   "w": 2160,
+   "h": 1350,
+   "ratio": 1.6,
+   "focus": "55% 55%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 400,
+     "avif": "/media/p/hero-teal-room-640.avif",
+     "webp": "/media/p/hero-teal-room-640.webp",
+     "avif_kb": 19,
+     "webp_kb": 26
+    },
+    {
+     "w": 1280,
+     "h": 800,
+     "avif": "/media/p/hero-teal-room-1280.avif",
+     "webp": "/media/p/hero-teal-room-1280.webp",
+     "avif_kb": 70,
+     "webp_kb": 100
+    },
+    {
+     "w": 1920,
+     "h": 1200,
+     "avif": "/media/p/hero-teal-room-1920.avif",
+     "webp": "/media/p/hero-teal-room-1920.webp",
+     "avif_kb": 206,
+     "webp_kb": 299
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkra8uLWKaOKXCucFD90jv/SrUMyOY0KETs2Mbht/OsvAkkJ8x/l6//WqWLUbyEgLLvXP8SgmsXFM1UrGxPZyQktMI15xhXDfyoqvqF5bzPutw6px8rAegz0980VlKDvoNSP/Z",
+   "colour": "#483822"
+  },
+  "hero-lamp-room": {
+   "id": "hero-lamp-room",
+   "section": "room2",
+   "alt": "The Lamp Room: double bed, cream patterned wallpaper, two wall lamps and a stained-glass bedside lamp",
+   "w": 2160,
+   "h": 1350,
+   "ratio": 1.6,
+   "focus": "45% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 400,
+     "avif": "/media/p/hero-lamp-room-640.avif",
+     "webp": "/media/p/hero-lamp-room-640.webp",
+     "avif_kb": 26,
+     "webp_kb": 35
+    },
+    {
+     "w": 1280,
+     "h": 800,
+     "avif": "/media/p/hero-lamp-room-1280.avif",
+     "webp": "/media/p/hero-lamp-room-1280.webp",
+     "avif_kb": 93,
+     "webp_kb": 134
+    },
+    {
+     "w": 1920,
+     "h": 1200,
+     "avif": "/media/p/hero-lamp-room-1920.avif",
+     "webp": "/media/p/hero-lamp-room-1920.webp",
+     "avif_kb": 229,
+     "webp_kb": 331
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCreSst/NGu0ho0HzDPcmobg/ZYHlZQWC5Xa1ZE+rkzXMm5jK3C5UYGDwPcVafU7GSEobJ23dT5m3k9egrn5HY359Qnu7qbT4pQ2BIT8pPpRQ2nXNzYRpCqRopJVWfJA+tFEfMmV76H/9k=",
+   "colour": "#685137"
+  },
+  "hero-midnight-room": {
+   "id": "hero-midnight-room",
+   "section": "room3",
+   "alt": "The Midnight Room: teak bed against black wallpaper with gold lines, lit by a single wall lamp",
+   "w": 2160,
+   "h": 1350,
+   "ratio": 1.6,
+   "focus": "60% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 400,
+     "avif": "/media/p/hero-midnight-room-640.avif",
+     "webp": "/media/p/hero-midnight-room-640.webp",
+     "avif_kb": 25,
+     "webp_kb": 37
+    },
+    {
+     "w": 1280,
+     "h": 800,
+     "avif": "/media/p/hero-midnight-room-1280.avif",
+     "webp": "/media/p/hero-midnight-room-1280.webp",
+     "avif_kb": 72,
+     "webp_kb": 110
+    },
+    {
+     "w": 1920,
+     "h": 1200,
+     "avif": "/media/p/hero-midnight-room-1920.avif",
+     "webp": "/media/p/hero-midnight-room-1920.webp",
+     "avif_kb": 159,
+     "webp_kb": 242
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDUtNYtLjR5ZcGUxNsZCuGz7Y61zGv3FxE26C0a3Vv4psF89+OgqHS7i3gNxBuldC28sDjPPp+FQavJayzyyO8xkcklc8Anmpv3Lt2Mtbma4mhE87ybWPDHOKKcLF44xcmSMIRkLklv5YooTXQlp9T/2Q==",
+   "colour": "#59514b"
+  },
+  "hall-chandelier": {
+   "id": "hall-chandelier",
+   "section": "hall",
+   "alt": "Living hall with the crystal chandelier lit, sofa on the left and the dining table beyond",
+   "w": 1688,
+   "h": 3000,
+   "ratio": 0.5627,
+   "focus": "50% 35%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1137,
+     "avif": "/media/p/hall-chandelier-640.avif",
+     "webp": "/media/p/hall-chandelier-640.webp",
+     "avif_kb": 55,
+     "webp_kb": 83
+    },
+    {
+     "w": 1280,
+     "h": 2275,
+     "avif": "/media/p/hall-chandelier-1280.avif",
+     "webp": "/media/p/hall-chandelier-1280.webp",
+     "avif_kb": 314,
+     "webp_kb": 405
+    },
+    {
+     "w": 1688,
+     "h": 3000,
+     "avif": "/media/p/hall-chandelier-1688.avif",
+     "webp": "/media/p/hall-chandelier-1688.webp",
+     "avif_kb": 625,
+     "webp_kb": 737
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAArABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwAMqOpKKWUdTjp9ak0+zF/OVDhAoyTjJrOvFmgtpXjYgEgEA9az7fU2jPyuyPjscGlKfQpRSNPVbRILh4gwcLxkUVkmZ3Yszk85HNFZNF3Nm8kBs3x7H9a55oPOnjCFVZu7HAqMj5QqXAKDJwCRin7ssrRsW4C/Kp60n5BbUdewGC2O8hyrYyvQ0U27E06gGOQj3znrRWiehElqQRqwYBVIc5H3cmtezgmjMZkkY7TlY92aZFwlSoSBkHBqWiky7OdgYPgkelFZk7tzyaKaiJs//9k=",
+   "colour": "#5e5145"
+  },
+  "hall-tv-wall": {
+   "id": "hall-tv-wall",
+   "section": "hall",
+   "alt": "The TV wall glowing amber from the light strip behind it",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "50% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/hall-tv-wall-640.avif",
+     "webp": "/media/p/hall-tv-wall-640.webp",
+     "avif_kb": 36,
+     "webp_kb": 46
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/hall-tv-wall-1280.avif",
+     "webp": "/media/p/hall-tv-wall-1280.webp",
+     "avif_kb": 221,
+     "webp_kb": 299
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/hall-tv-wall-1920.avif",
+     "webp": "/media/p/hall-tv-wall-1920.webp",
+     "avif_kb": 525,
+     "webp_kb": 528
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlbbfIye4zWlBPYxXCxSyeYxOMR84/HpVKBWniQDG6RGAye5NOttDvI545H8pVDA8yrWL5b6s1V7aI1b2zRLmWNeinAHeijUJ1a+neNsqXJBFFRFuxbSuS6JpAZUDzIQqkbeQfzq9c6S0YzHI//oQrFsr2SMgqSGFbceryPECV+bpmuep7RSumbw5GrWMS9tXhbcZQ4PYD7tFO1O8M+d6gn1orohdrUxnZPQ//2Q==",
+   "colour": "#7a5939"
+  },
+  "hall-dining-mandir": {
+   "id": "hall-dining-mandir",
+   "section": "dining",
+   "alt": "Round glass dining table for four, with the small mandir on the wall behind",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "60% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/hall-dining-mandir-640.avif",
+     "webp": "/media/p/hall-dining-mandir-640.webp",
+     "avif_kb": 39,
+     "webp_kb": 51
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/hall-dining-mandir-1280.avif",
+     "webp": "/media/p/hall-dining-mandir-1280.webp",
+     "avif_kb": 198,
+     "webp_kb": 269
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/hall-dining-mandir-1920.avif",
+     "webp": "/media/p/hall-dining-mandir-1920.webp",
+     "avif_kb": 474,
+     "webp_kb": 581
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmjarvwv8AFGx/lVMB45QAeCa0YpMvn+7E9VYpkW5RpFVgOzDIqQRKAXty6HsecUVZeZGhkOI0352hRtGcdqKtIXUqWStIXRG+domAyDR5bKxcuoMRwA3f6VJodus12d43bB0JxzW/NodtI4ZiwHOcHqfWs7XNE1E5aW4eVskDjoKK6G6sbeBBsQDHtRVIl2Z//9k=",
+   "colour": "#46423b"
+  },
+  "hall-mandir": {
+   "id": "hall-mandir",
+   "section": "dining",
+   "alt": "The mandir with Ganesh ji, lit from inside",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "60% 35%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/hall-mandir-640.avif",
+     "webp": "/media/p/hall-mandir-640.webp",
+     "avif_kb": 35,
+     "webp_kb": 46
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/hall-mandir-1280.avif",
+     "webp": "/media/p/hall-mandir-1280.webp",
+     "avif_kb": 227,
+     "webp_kb": 327
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/hall-mandir-1920.avif",
+     "webp": "/media/p/hall-mandir-1920.webp",
+     "avif_kb": 567,
+     "webp_kb": 599
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDj5IwM4qJUJkGAT9KlZ+fz/rVrTJ/JuGYKGwjDkZ64qBoq+RKhxKjLu6bhRWne3k12YjMMMoKjJzxRVIHa+hkNyeOlESMz4DFT7HFMJORg9qsWsnzBux4ORmp2HYkWMo2Wdj25OaKZJI7RLwqj2oqrisf/2Q==",
+   "colour": "#332e26"
+  },
+  "evening-reading": {
+   "id": "evening-reading",
+   "section": "evening",
+   "alt": "A guest reading on the sofa beside a lit candle",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "40% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/evening-reading-640.avif",
+     "webp": "/media/p/evening-reading-640.webp",
+     "avif_kb": 25,
+     "webp_kb": 31
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/evening-reading-1280.avif",
+     "webp": "/media/p/evening-reading-1280.webp",
+     "avif_kb": 76,
+     "webp_kb": 95
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/evening-reading-1920.avif",
+     "webp": "/media/p/evening-reading-1920.webp",
+     "avif_kb": 158,
+     "webp_kb": 209
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC1HZgL0rk9Zj8rVJUA4AB/StG+8RSzeWLPdAFXMmcEk9gD6VjySyEvLclpJmI2seT+P4U5NMUYtaj4vuCio4mGxRntRWRVitbZWVWaNmQH5uD0qxCsl1L5CRh8sNrAZPXFQrdvkF8tj1Y1OlzCp/diXftyeQo/SquNBLC0bchdw7KwIxRStcyFjtCKfUDP86KQ9D//2Q==",
+   "colour": "#45423e"
+  },
+  "evening-phone": {
+   "id": "evening-phone",
+   "section": "evening",
+   "alt": "Looking down at the coffee table: a book, a candle, and a phone showing 8:32",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "55% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/evening-phone-640.avif",
+     "webp": "/media/p/evening-phone-640.webp",
+     "avif_kb": 46,
+     "webp_kb": 66
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/evening-phone-1280.avif",
+     "webp": "/media/p/evening-phone-1280.webp",
+     "avif_kb": 159,
+     "webp_kb": 229
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/evening-phone-1920.avif",
+     "webp": "/media/p/evening-phone-1920.webp",
+     "avif_kb": 387,
+     "webp_kb": 546
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC5pl5YyKdlzE2wZIzzT31JLi68hTsQDdgnBb0z6CvPYrtoyvyqyjHBHP51c88Ty+fHK0UqryxbJPpiocb+hopW9Ttvtf2NWE0Pm2z5RnC/Kjf3Qf8AI7UVnaVqYt7F7S7KPCqcbzneO4+o9KKm7XWxTjfVo4pI95+TLEDJArUtLjEXl28SeUVxJuXP6/56D0rLjfaibRhlbO4dc/WrourlmLpLskPzsy8Z7dPXmrJjYsEwyXKrklgMsO1FRR+UkfmRqQdvUnNFZTbm7o1Vluf/2Q==",
+   "colour": "#62514a"
+  },
+  "evening-photo-book": {
+   "id": "evening-photo-book",
+   "section": "evening",
+   "alt": "A guest turning the pages of a photo book at the coffee table",
+   "w": 3000,
+   "h": 2000,
+   "ratio": 1.5,
+   "focus": "45% 55%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 427,
+     "avif": "/media/p/evening-photo-book-640.avif",
+     "webp": "/media/p/evening-photo-book-640.webp",
+     "avif_kb": 21,
+     "webp_kb": 27
+    },
+    {
+     "w": 1280,
+     "h": 853,
+     "avif": "/media/p/evening-photo-book-1280.avif",
+     "webp": "/media/p/evening-photo-book-1280.webp",
+     "avif_kb": 69,
+     "webp_kb": 87
+    },
+    {
+     "w": 1920,
+     "h": 1280,
+     "avif": "/media/p/evening-photo-book-1920.avif",
+     "webp": "/media/p/evening-photo-book-1920.webp",
+     "avif_kb": 147,
+     "webp_kb": 188
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDO1bXJbWZbeHGzYGJH8We3tU2nXk72H2iVVuIyNm1RiRCOh/H1rkhJvlDSEkd6uwXVxYu8lswCHKrnB4+nr71PKtjWMle7NK4vZLpZIp4zIY/41GSPrRVJrxbgPOCYrkcnaOG+tFZuDiXJo//Z",
+   "colour": "#59423e"
+  },
+  "evening-tv-temple": {
+   "id": "evening-tv-temple",
+   "section": "evening",
+   "alt": "Watching a film about Kashi on the backlit TV",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "45% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/evening-tv-temple-640.avif",
+     "webp": "/media/p/evening-tv-temple-640.webp",
+     "avif_kb": 29,
+     "webp_kb": 42
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/evening-tv-temple-1280.avif",
+     "webp": "/media/p/evening-tv-temple-1280.webp",
+     "avif_kb": 79,
+     "webp_kb": 116
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/evening-tv-temple-1920.avif",
+     "webp": "/media/p/evening-tv-temple-1920.webp",
+     "avif_kb": 195,
+     "webp_kb": 263
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDQmZbllhOmyLIVLgLICcdM4/GqMumQZCvb3iNjOAgNNiv2W8TUC0cjS8R4HT2/KummkVry3kDAKEPHqDjP9K554SEbO5cMTJ3Vtjz3W0hslj8nzGZiQRKm3H+NFdF4z003MXno3MUZIQd+Rk/lRVRjGPultzl7yMy20HWoA4hiCo45XzFIHv1qWX+2NNswly0SoTwWYE/gAacmswIwx5+e3A/xrntQv5LyeeV2PGcA/kP0rCE51Fyy2NXCEXzEmoa9f3KBPOZYcbAAByBRVG/AUxIowFQUV0xSauYzbi7Jn//Z",
+   "colour": "#847054"
+  },
+  "evening-tv-banaras": {
+   "id": "evening-tv-banaras",
+   "section": "evening",
+   "alt": "From the sofa: the TV shows the word banaras, the wall glows behind it",
+   "w": 3000,
+   "h": 2250,
+   "ratio": 1.3333,
+   "focus": "55% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 480,
+     "avif": "/media/p/evening-tv-banaras-640.avif",
+     "webp": "/media/p/evening-tv-banaras-640.webp",
+     "avif_kb": 21,
+     "webp_kb": 27
+    },
+    {
+     "w": 1280,
+     "h": 960,
+     "avif": "/media/p/evening-tv-banaras-1280.avif",
+     "webp": "/media/p/evening-tv-banaras-1280.webp",
+     "avif_kb": 58,
+     "webp_kb": 74
+    },
+    {
+     "w": 1920,
+     "h": 1440,
+     "avif": "/media/p/evening-tv-banaras-1920.avif",
+     "webp": "/media/p/evening-tv-banaras-1920.webp",
+     "avif_kb": 111,
+     "webp_kb": 141
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDNsoYvtjq+OZsAevSnzanhpo3lSIxysoAtdw25wPrWPeZTVI5Xy0asGOAcDBzjNdNBrbXe4RRB8AFvnA6+mTXLJKD5rJ+prG8ko3sZrqJ7O2ndQJJEJbAx3I6UVavbtGGGgdJe24gjH50VC2KZzELNleT271IxIJwcc0UVswQwSPu++3HvRRRUAz//2Q==",
+   "colour": "#6d5c38"
+  },
+  "evening-tv-ganga": {
+   "id": "evening-tv-ganga",
+   "section": "evening",
+   "alt": "Feet up on the sofa, the Ganga on screen",
+   "w": 3000,
+   "h": 2250,
+   "ratio": 1.3333,
+   "focus": "50% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 480,
+     "avif": "/media/p/evening-tv-ganga-640.avif",
+     "webp": "/media/p/evening-tv-ganga-640.webp",
+     "avif_kb": 22,
+     "webp_kb": 28
+    },
+    {
+     "w": 1280,
+     "h": 960,
+     "avif": "/media/p/evening-tv-ganga-1280.avif",
+     "webp": "/media/p/evening-tv-ganga-1280.webp",
+     "avif_kb": 60,
+     "webp_kb": 75
+    },
+    {
+     "w": 1920,
+     "h": 1440,
+     "avif": "/media/p/evening-tv-ganga-1920.avif",
+     "webp": "/media/p/evening-tv-ganga-1920.webp",
+     "avif_kb": 114,
+     "webp_kb": 141
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCPS4l8xypOfLbGOvTtWqs1oUAkikL4ALbX5rAtbz7O/wAluzt/eq7PqsscI/0cKzcjJzj3rkouUbrlTv3Lr0lUt7zVuxkXqwyXDqrqXHJUHkUVnLGq6i8x8wKTlSQOc9aKHG2iLV2dNpigljgZA4OKw5mb7IoycZPf3ooql8LGjJuGIPU/nRRRWi2Iluf/2Q==",
+   "colour": "#746a48"
+  },
+  "evening-friends": {
+   "id": "evening-friends",
+   "section": "evening",
+   "alt": "Three friends on the bed in the Teal Room, looking at a phone, bedside lamp on",
+   "w": 3000,
+   "h": 2250,
+   "ratio": 1.3333,
+   "focus": "55% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 480,
+     "avif": "/media/p/evening-friends-640.avif",
+     "webp": "/media/p/evening-friends-640.webp",
+     "avif_kb": 31,
+     "webp_kb": 41
+    },
+    {
+     "w": 1280,
+     "h": 960,
+     "avif": "/media/p/evening-friends-1280.avif",
+     "webp": "/media/p/evening-friends-1280.webp",
+     "avif_kb": 83,
+     "webp_kb": 105
+    },
+    {
+     "w": 1920,
+     "h": 1440,
+     "avif": "/media/p/evening-friends-1920.avif",
+     "webp": "/media/p/evening-friends-1920.webp",
+     "avif_kb": 151,
+     "webp_kb": 190
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCS5to4wGjlBIA6cGpLXU5DvjnVZwEJDN94YGetYjXVnnD3sigxjhApYOT05OMY70ltaalctm1mttrDG7zVyMjnjJpyaaMqcJqVzTGpGZ/khTbtHCt8wYnoSfb2orHvI7nRRGJjGXchiFdTnH6/jRWdpdDdtXZzZ/1gqU8cjg0UVZI7cXBLkscAZPNFFFIZ/9k=",
+   "colour": "#606b67"
+  },
+  "evening-friends-close": {
+   "id": "evening-friends-close",
+   "section": "evening",
+   "alt": "Friends talking on the bed under the teal wall",
+   "w": 3000,
+   "h": 2250,
+   "ratio": 1.3333,
+   "focus": "60% 65%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 480,
+     "avif": "/media/p/evening-friends-close-640.avif",
+     "webp": "/media/p/evening-friends-close-640.webp",
+     "avif_kb": 33,
+     "webp_kb": 43
+    },
+    {
+     "w": 1280,
+     "h": 960,
+     "avif": "/media/p/evening-friends-close-1280.avif",
+     "webp": "/media/p/evening-friends-close-1280.webp",
+     "avif_kb": 91,
+     "webp_kb": 113
+    },
+    {
+     "w": 1920,
+     "h": 1440,
+     "avif": "/media/p/evening-friends-close-1920.avif",
+     "webp": "/media/p/evening-friends-close-1920.webp",
+     "avif_kb": 166,
+     "webp_kb": 203
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDRP2U3E/mttfJrOmmEMu6BmUjoQcVQ1e7WK+ugJCr8kZA64GPwqMrFqCQHTbpBMVAlE0oXB9gR9e9UmrHNKnKUm0a9xqdy8lmpkH7wHccDJ5IoqjJo2rWW24wl1sB4Q5x9AfrniislE65TaSVjK8Rgfb3OBkn/AArFi+5RRTWwnudR4XuZyHUzSFQOBuOKKKKEUf/Z",
+   "colour": "#697973"
+  },
+  "evening-laugh": {
+   "id": "evening-laugh",
+   "section": "evening",
+   "alt": "A guest laughing on the sofa, book in hand",
+   "w": 3000,
+   "h": 2250,
+   "ratio": 1.3333,
+   "focus": "55% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 480,
+     "avif": "/media/p/evening-laugh-640.avif",
+     "webp": "/media/p/evening-laugh-640.webp",
+     "avif_kb": 21,
+     "webp_kb": 27
+    },
+    {
+     "w": 1280,
+     "h": 960,
+     "avif": "/media/p/evening-laugh-1280.avif",
+     "webp": "/media/p/evening-laugh-1280.webp",
+     "avif_kb": 77,
+     "webp_kb": 99
+    },
+    {
+     "w": 1920,
+     "h": 1440,
+     "avif": "/media/p/evening-laugh-1920.avif",
+     "webp": "/media/p/evening-laugh-1920.webp",
+     "avif_kb": 188,
+     "webp_kb": 249
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBbXVNOjA3XC8ein/Cp38TWaSIkDDiRQ7SKcbOckY/rXGxPBuAeQgn2/wDrU63MAkR/OUYPJCZ3E+ua51q9TZqx6Nd6vpcQCvdRksoYbctwenSivPMgTyowOeDuGOeKKjmNORGbtGwcCrESjCHAzg80UVpLYxjua15BCH4iQcD+EelFFFTHYctz/9k=",
+   "colour": "#745d45"
+  },
+  "evening-bed-phone": {
+   "id": "evening-bed-phone",
+   "section": "evening",
+   "alt": "Winding down on the bed in the Lamp Room, stained-glass lamp lit",
+   "w": 2250,
+   "h": 3000,
+   "ratio": 0.75,
+   "focus": "55% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 853,
+     "avif": "/media/p/evening-bed-phone-640.avif",
+     "webp": "/media/p/evening-bed-phone-640.webp",
+     "avif_kb": 50,
+     "webp_kb": 60
+    },
+    {
+     "w": 1280,
+     "h": 1707,
+     "avif": "/media/p/evening-bed-phone-1280.avif",
+     "webp": "/media/p/evening-bed-phone-1280.webp",
+     "avif_kb": 129,
+     "webp_kb": 155
+    },
+    {
+     "w": 1920,
+     "h": 2560,
+     "avif": "/media/p/evening-bed-phone-1920.avif",
+     "webp": "/media/p/evening-bed-phone-1920.webp",
+     "avif_kb": 236,
+     "webp_kb": 280
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC/bwEscn5T1GO2KuG3Jb9B7e9LARGjyYLEKW2/h0rMfXkSxuTdlRIQREqD5myP5D1rMslvYVaIlcEf3s5orP8AD9rDDpbTpIf3pwUZuFI4/OimhMd4hVrN45Y7rzUbJIU4CmuY1uXN+0qII0dVZdq8ciraa1ElyrKGkVR/Gc/lV+6nh1GAJI2Y25OOBWVNtasuXZHPveubcpGSA/3veitQ6HFCd5nkCdcmPdiiuhNGTu2f/9k=",
+   "colour": "#7f7568"
+  },
+  "evening-desk": {
+   "id": "evening-desk",
+   "section": "evening",
+   "alt": "At the desk in the Lamp Room with a photo book and a candle",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "50% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/evening-desk-640.avif",
+     "webp": "/media/p/evening-desk-640.webp",
+     "avif_kb": 43,
+     "webp_kb": 53
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/evening-desk-1280.avif",
+     "webp": "/media/p/evening-desk-1280.webp",
+     "avif_kb": 145,
+     "webp_kb": 179
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/evening-desk-1920.avif",
+     "webp": "/media/p/evening-desk-1920.webp",
+     "avif_kb": 324,
+     "webp_kb": 371
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDIiuRFqluXzs28gHHqKfLIDkVDrFsbG9tmfBymSDVO8V53JtH8y3z6gN+NSnoJx1Fm5NFKllKgKyFhJgMF4IKnoaKCttGdd4gsracvNKUYwqqlGz8oPfj8K5waVDc2F6IAYLu2HmbNxAlTv17itnXtXsbW8nhe1nknUKWYOApyOOoP8q5i61uW4iaLyYkQsCDtG8Y7ZAFTG5bt3HRSNZxrO4Vn4wpPb0oqjLI8se5segxRVoU7Nn//2Q==",
+   "colour": "#59524a"
+  },
+  "teal-doorway": {
+   "id": "teal-doorway",
+   "section": "room1",
+   "alt": "Looking from the living hall through the green curtain into the Teal Room",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "50% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/teal-doorway-640.avif",
+     "webp": "/media/p/teal-doorway-640.webp",
+     "avif_kb": 19,
+     "webp_kb": 29
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/teal-doorway-1280.avif",
+     "webp": "/media/p/teal-doorway-1280.webp",
+     "avif_kb": 57,
+     "webp_kb": 97
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/teal-doorway-1920.avif",
+     "webp": "/media/p/teal-doorway-1920.webp",
+     "avif_kb": 183,
+     "webp_kb": 261
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDKBjtLyORywCxucqOeMVemvGayMqSv5bJnllBx9M5rO1BlF1BkAgqwP5iuit7WyjkkC2sQ+TOPK/2m9fwpy3COxxlwgEOR6H+dFNnf92V6Y3fzoqUJEup3JWWJgFb5SMMM96tafeXd8l0SV+WMkkDHv/jVIKu3JBJ2nqasacYLm3PntcGVF4Ifim9WNaFC5zkYHGKKSSIiXYjHG3PP1opDZ//Z",
+   "colour": "#4c4c4b"
+  },
+  "teal-wall-lamp": {
+   "id": "teal-wall-lamp",
+   "section": "room1",
+   "alt": "Wall lamp throwing light up and down the teal wallpaper",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "40% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/teal-wall-lamp-640.avif",
+     "webp": "/media/p/teal-wall-lamp-640.webp",
+     "avif_kb": 37,
+     "webp_kb": 50
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/teal-wall-lamp-1280.avif",
+     "webp": "/media/p/teal-wall-lamp-1280.webp",
+     "avif_kb": 240,
+     "webp_kb": 336
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/teal-wall-lamp-1920.avif",
+     "webp": "/media/p/teal-wall-lamp-1920.webp",
+     "avif_kb": 546,
+     "webp_kb": 565
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDj4WLSRKAM5259c1oaY3kamEY8MTGf5VBpdlDfXHkPLJE7fdKKDz+JFQx7llBj3Eg7lLdT6ZoEal0QHAPY0VLf2sgjjuSAIpeVO4d+aKdx2My0mSLUvMz8gOOOOvX+tVlkAJ25PJ79qjQERB8/xYoJHYYBFIRefU3VYl8qM4QYJorPm/5Z/wC6P60Uiz//2Q==",
+   "colour": "#383a39"
+  },
+  "teal-bed-day": {
+   "id": "teal-bed-day",
+   "section": "room1",
+   "alt": "The Teal Room by day: double bed with floral sheets under the teal wall",
+   "w": 2000,
+   "h": 3000,
+   "ratio": 0.6667,
+   "focus": "50% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 960,
+     "avif": "/media/p/teal-bed-day-640.avif",
+     "webp": "/media/p/teal-bed-day-640.webp",
+     "avif_kb": 42,
+     "webp_kb": 52
+    },
+    {
+     "w": 1280,
+     "h": 1920,
+     "avif": "/media/p/teal-bed-day-1280.avif",
+     "webp": "/media/p/teal-bed-day-1280.webp",
+     "avif_kb": 112,
+     "webp_kb": 139
+    },
+    {
+     "w": 1920,
+     "h": 2880,
+     "avif": "/media/p/teal-bed-day-1920.avif",
+     "webp": "/media/p/teal-bed-day-1920.webp",
+     "avif_kb": 190,
+     "webp_kb": 236
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAkABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDcacEfLj8azblnaRsKpB7jqKkV91tHIVwXA4X3qI6jDaMQ6NJIw4Ur0/Gsebsa8ltWVTYNIS8h2oO5oqld3U962JG+XsinAFFXZmXtF0NWCUPY2uO4U4/CsrUpALxDx93/ABrRGnrLapCblgABhk4NQReH7KEHeZJ93USNwfwFQo63NZyurIoPOioNvWip5dCsVZz5T4PZZCAKK15jD2Y/Qp5GsBuOdjFB9KNRv54JAsbAA98UUUkWc1qOp3TymMynaeTRRRQxn//Z",
+   "colour": "#867d70"
+  },
+  "teal-bedside": {
+   "id": "teal-bedside",
+   "section": "room1",
+   "alt": "Bedside table with a clock, under the wall lamp in the Teal Room",
+   "w": 1476,
+   "h": 2580,
+   "ratio": 0.5721,
+   "focus": "50% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1119,
+     "avif": "/media/p/teal-bedside-640.avif",
+     "webp": "/media/p/teal-bedside-640.webp",
+     "avif_kb": 109,
+     "webp_kb": 135
+    },
+    {
+     "w": 1280,
+     "h": 2237,
+     "avif": "/media/p/teal-bedside-1280.avif",
+     "webp": "/media/p/teal-bedside-1280.webp",
+     "avif_kb": 371,
+     "webp_kb": 456
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAqABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCOS0kS3tSXRgQTGQnfPQk/nVdodvBy/wA33P8Aa78enat77PGyL3XOAM529OaoXUYQED5O27plfp3NOK0MpbmNJH153f3mI+79M/54oqSfAA3Lgfw44z7nv70UWFcnbV5I0YuSjDls8ArxxiqcmrwuTukyrHdtAIAPak1/TX0wCCWRXLL5ikdfTFLYabYSMHmulmUDhFXAz74OcUuY09nfchN9CT8swVm6nBwo9PWiuqFrpK26hbSxZsclvlH680UuYr2R588ztycDoOAKiBOc1J/yzaoqYEy3MyjiV8fXNFR9qKQ9T//Z",
+   "colour": "#545d5c"
+  },
+  "teal-room-wide": {
+   "id": "teal-room-wide",
+   "section": "room1",
+   "alt": "The Teal Room from the doorway: bed, wardrobe, air conditioner and the window at the far end",
+   "w": 1780,
+   "h": 3000,
+   "ratio": 0.5933,
+   "focus": "45% 55%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1079,
+     "avif": "/media/p/teal-room-wide-640.avif",
+     "webp": "/media/p/teal-room-wide-640.webp",
+     "avif_kb": 37,
+     "webp_kb": 51
+    },
+    {
+     "w": 1280,
+     "h": 2157,
+     "avif": "/media/p/teal-room-wide-1280.avif",
+     "webp": "/media/p/teal-room-wide-1280.webp",
+     "avif_kb": 108,
+     "webp_kb": 142
+    },
+    {
+     "w": 1780,
+     "h": 3000,
+     "avif": "/media/p/teal-room-wide-1780.avif",
+     "webp": "/media/p/teal-room-wide-1780.webp",
+     "avif_kb": 191,
+     "webp_kb": 243
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAoABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCzJAYgHX5kPIIqzbXAcopO0A5PvisC0vZ7I4Q7o+8bdP8A61ajX1jJarNgwMDhuCefQVzttbmkGp7G096qqeRRXOve2ru8YcgqASZDtBz0x60VVwasYX2qFh/rU/76qRpVfTG2kECVeh9jUFtr9vFCsbaXAVU5GAP6irp8QaXPHsn019vXAYD+WKck2TTSg73L9n9lfRriSSKMzLGwDlMnouOfzorIudYtWgMNhYJGrDlpGJI+nNFS0EtWUpNJB5jbHtVSWxnj/hyPaiinzMqyJ7GA+VLJIpCoDwR1OKKKKHqQz//Z",
+   "colour": "#6d6551"
+  },
+  "lamp-wall-light": {
+   "id": "lamp-wall-light",
+   "section": "room2",
+   "alt": "Close view of the wall lamp on the cream patterned wallpaper",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "55% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/lamp-wall-light-640.avif",
+     "webp": "/media/p/lamp-wall-light-640.webp",
+     "avif_kb": 34,
+     "webp_kb": 46
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/lamp-wall-light-1280.avif",
+     "webp": "/media/p/lamp-wall-light-1280.webp",
+     "avif_kb": 230,
+     "webp_kb": 341
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/lamp-wall-light-1920.avif",
+     "webp": "/media/p/lamp-wall-light-1920.webp",
+     "avif_kb": 550,
+     "webp_kb": 675
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDGEYSCbYp3R4XPua6PRYRE4D4DSJgj361DFCiA4UDccn3NUtYvp7BoJbcLuyQCRkA/SiSdhxauSeIrGP7S844JG3FFUo7+bU7QTXBUuCV+UYH5UVUY2RMpXZeW+jEbtniPINXrKCK8mhlkXcEbcg98VyUTnyHXnLHOa6fQZszpGAdqqaTbsUkrh4gljtMJFBGCx3fKoHb2oqLxcoMVvKOCcrRWauWz/9k=",
+   "colour": "#7c7576"
+  },
+  "lamp-night": {
+   "id": "lamp-night",
+   "section": "room2",
+   "alt": "The Lamp Room at night, lit only by the wall lamp",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "40% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/lamp-night-640.avif",
+     "webp": "/media/p/lamp-night-640.webp",
+     "avif_kb": 28,
+     "webp_kb": 41
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/lamp-night-1280.avif",
+     "webp": "/media/p/lamp-night-1280.webp",
+     "avif_kb": 162,
+     "webp_kb": 258
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/lamp-night-1920.avif",
+     "webp": "/media/p/lamp-night-1920.webp",
+     "avif_kb": 567,
+     "webp_kb": 641
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDF8NsEeZixjKIW3AZGB1zUt/fkXb+crys6qV5GBxmqOkgC2vm3MpEOBhiMnPT8gabfMDexljkbEyf+AiuOUU5s7IytFFSaQyzYKhQfTk0UHb9oTaeN1FaN8uxCjdklu4W3Iyys2R7HtzTb5v3q/wC6v/oIqrE235scg9adJPvOWGT61fL71yOb3REb96h9xRTC4yCFAxRTlC4lOx//2Q==",
+   "colour": "#4a2e1c"
+  },
+  "lamp-stained-glass": {
+   "id": "lamp-stained-glass",
+   "section": "room2",
+   "alt": "The stained-glass bedside lamp",
+   "w": 1424,
+   "h": 2532,
+   "ratio": 0.5624,
+   "focus": "40% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1138,
+     "avif": "/media/p/lamp-stained-glass-640.avif",
+     "webp": "/media/p/lamp-stained-glass-640.webp",
+     "avif_kb": 55,
+     "webp_kb": 72
+    },
+    {
+     "w": 1280,
+     "h": 2276,
+     "avif": "/media/p/lamp-stained-glass-1280.avif",
+     "webp": "/media/p/lamp-stained-glass-1280.webp",
+     "avif_kb": 176,
+     "webp_kb": 211
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAArABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDTuZUjhJbJyONtc9dXM0kZUuVTrtU4FegfY7RkDGJeORXL+LrCOF1ubdQEf5XA6A9jXA5NvU6Euxz8bhPLaTmPeoYeozzRVaaRvLCAnk8460VvTvYmb2OwGrnb94hT044qjqV8ZkaN2BQj5sHrVE29w4DIxAzkkKARVWZSJGMsm5+vXNctOUW7I2lTa1kRjTLychoovl5+ZjgUV0CXYkt0ktzt2fKR/SiuhOxlozl31RwmA/FUTeMz7upz3qlITtbnuaWLkDNVChGGqCpWlLQ17e/aObIJ2MAGWis4H5qK09mmY8zR/9k=",
+   "colour": "#81673e"
+  },
+  "lamp-room-day": {
+   "id": "lamp-room-day",
+   "section": "room2",
+   "alt": "Wardrobe, air conditioner and green curtains in the Lamp Room",
+   "w": 1695,
+   "h": 1840,
+   "ratio": 0.9212,
+   "focus": "50% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 695,
+     "avif": "/media/p/lamp-room-day-640.avif",
+     "webp": "/media/p/lamp-room-day-640.webp",
+     "avif_kb": 26,
+     "webp_kb": 33
+    },
+    {
+     "w": 1280,
+     "h": 1389,
+     "avif": "/media/p/lamp-room-day-1280.avif",
+     "webp": "/media/p/lamp-room-day-1280.webp",
+     "avif_kb": 70,
+     "webp_kb": 89
+    },
+    {
+     "w": 1695,
+     "h": 1840,
+     "avif": "/media/p/lamp-room-day-1695.avif",
+     "webp": "/media/p/lamp-room-day-1695.webp",
+     "avif_kb": 106,
+     "webp_kb": 132
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAaABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC7dS2dlgu74b7qgZJq3bPHNarNGQgdcgBdzfjXP69INlsfdv6VtaLIDpNv/un+Zrn5mtzZxTV0Yd009wuZpGYemcD8qKgnuflYZ74orRHnu73Kc9y06IkgXamduSeK2dGvdunhT0QkLgdq5iAb79Fb5lPY8iuugRVhwqhR7Cm4ROr2kupzFwXQEOpDE55orXvANp4op8plZH//2Q==",
+   "colour": "#747761"
+  },
+  "lamp-room-tall": {
+   "id": "lamp-room-tall",
+   "section": "room2",
+   "alt": "Corner of the Lamp Room with the desk and the wall lamp",
+   "w": 1440,
+   "h": 2700,
+   "ratio": 0.5333,
+   "focus": "60% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1200,
+     "avif": "/media/p/lamp-room-tall-640.avif",
+     "webp": "/media/p/lamp-room-tall-640.webp",
+     "avif_kb": 43,
+     "webp_kb": 55
+    },
+    {
+     "w": 1280,
+     "h": 2400,
+     "avif": "/media/p/lamp-room-tall-1280.avif",
+     "webp": "/media/p/lamp-room-tall-1280.webp",
+     "avif_kb": 117,
+     "webp_kb": 151
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAtABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDQ+zuyYTAJ7+lRNaCJCFH1J6mtW1liK4f923v0pt0Y8cYqEyrHM3cIycgUVfngL5OOPU8Cik2ilc3boRjSi4KlhjGe1cvpurubpEdeWOAV/wADUt/eMLB1z6VhWDgXsJPZqyVmrDcnGR01wXkLEkgZ6dPzoqN7kYYDAGaK0UUiXJtmJdXKT27ojqXPbOKpWqSJOjkDCnPrVHO52z3NOBIyQcfSpUGtinKLeqNCe9uQzgAgZ44HSis7zXwfmb8TmiqSkXzUu39fef/Z",
+   "colour": "#867766"
+  },
+  "midnight-door": {
+   "id": "midnight-door",
+   "section": "room3",
+   "alt": "The Midnight Room: cream door, black wallpaper and a wall lamp",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "50% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/midnight-door-640.avif",
+     "webp": "/media/p/midnight-door-640.webp",
+     "avif_kb": 27,
+     "webp_kb": 40
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/midnight-door-1280.avif",
+     "webp": "/media/p/midnight-door-1280.webp",
+     "avif_kb": 84,
+     "webp_kb": 121
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/midnight-door-1920.avif",
+     "webp": "/media/p/midnight-door-1920.webp",
+     "avif_kb": 207,
+     "webp_kb": 277
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDK0Pw/b3ltHcTvIdy52ggCrMVrax3V3HIiiKKXYo79M/yzVzw5IP7MhH+z/WsDV53h1i9UNgNIG/8AHRShLXUco6EeoLa4PkjHy5orMklLd+2KKtu5KVjpdCuClmijqFOAaydSjmm1G5kRQ5DBSu7JHyjt6e9WrXy4FQR7z/vGpJ0RwXYEg9e2enpUKNmW5XRhSxTR/wCshK9uhoq3dbWBGWO3kljk9fWimSf/2Q==",
+   "colour": "#4d4b4b"
+  },
+  "midnight-bed": {
+   "id": "midnight-bed",
+   "section": "room3",
+   "alt": "Bed in the Midnight Room with the door to the balcony open",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "40% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/midnight-bed-640.avif",
+     "webp": "/media/p/midnight-bed-640.webp",
+     "avif_kb": 48,
+     "webp_kb": 78
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/midnight-bed-1280.avif",
+     "webp": "/media/p/midnight-bed-1280.webp",
+     "avif_kb": 248,
+     "webp_kb": 401
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/midnight-bed-1920.avif",
+     "webp": "/media/p/midnight-bed-1920.webp",
+     "avif_kb": 525,
+     "webp_kb": 651
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDjrS7ltm+XDIeqtyK6mwk0i+tNpPk3Z6KW4/8A1VyBxVi0iWYOrAE7GOD2xjn+dRJFR3N+90yJYXkVTIAM7j8q/h60Vk2shvJQty0kyqhwu/pjpRRew7NkKae7IGd0jzn5TnNW9NsriJpJDFuUxMAcZB6Vds5iVAVQTsBAJwPU1Z88pCZT8pOeVNNxurCi7O7KNvK1y4WK1hjaIMSB8uQeKKW+v5o967yWTviip5C+dH//2Q==",
+   "colour": "#504640"
+  },
+  "midnight-wide": {
+   "id": "midnight-wide",
+   "section": "room3",
+   "alt": "The Midnight Room with its two wall lamps on",
+   "w": 1368,
+   "h": 2670,
+   "ratio": 0.5124,
+   "focus": "50% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1249,
+     "avif": "/media/p/midnight-wide-640.avif",
+     "webp": "/media/p/midnight-wide-640.webp",
+     "avif_kb": 89,
+     "webp_kb": 134
+    },
+    {
+     "w": 1280,
+     "h": 2498,
+     "avif": "/media/p/midnight-wide-1280.avif",
+     "webp": "/media/p/midnight-wide-1280.webp",
+     "avif_kb": 351,
+     "webp_kb": 424
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAvABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDl7fWbmL5ZCJk/2utb+jf2bqDP9oYwsBnbkDNccaVSSG9hmk0NaHX3unQoWkjbbB1UuRnFFYlhPdGUMStwxTCiU52j2zRSvbdlN32RkmlRtu73Uirj6ddJ9+EL9cZH4Uj2QUAeapbuApqiC1pTYmj/AN0j9KKis45YZ4yyEAdT+FFZSWpcdjbh/s+5zKshV+STJzipjBEsHyujZPBUjmudLnAL/wDfQ/wpYb2e1cNG2cdP8frVqTKcEb8kAIwEKsvPQA4NFZ9pqySMqTDOPu7l3bfoevHoaK10MdT/2Q==",
+   "colour": "#463f3e"
+  },
+  "kitchen-wide": {
+   "id": "kitchen-wide",
+   "section": "kitchen",
+   "alt": "The kitchen: L-shaped counter, gas stove with chimney, fridge and water purifier",
+   "w": 2475,
+   "h": 2000,
+   "ratio": 1.2375,
+   "focus": "50% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 517,
+     "avif": "/media/p/kitchen-wide-640.avif",
+     "webp": "/media/p/kitchen-wide-640.webp",
+     "avif_kb": 21,
+     "webp_kb": 29
+    },
+    {
+     "w": 1280,
+     "h": 1034,
+     "avif": "/media/p/kitchen-wide-1280.avif",
+     "webp": "/media/p/kitchen-wide-1280.webp",
+     "avif_kb": 60,
+     "webp_kb": 77
+    },
+    {
+     "w": 1920,
+     "h": 1552,
+     "avif": "/media/p/kitchen-wide-1920.avif",
+     "webp": "/media/p/kitchen-wide-1920.webp",
+     "avif_kb": 110,
+     "webp_kb": 140
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAATABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCGa5uJL9VhYIqIpkkboF6fpWjpl/DNJbCWTd5qljuIATA5BrnX1JI7wR/PuYKBjGOoI6+4FSq0bzyfaI0kaNQ5J5AFTKRSvcbBcxG8uZHCytuJVm5A5PNFQ6tdW7JELUKic5IHWilHVDm22Zkyg3Qf+IY5qbzHxcHcctCQfeiihkmYpxD/AMD/AKUUUVQM/9k=",
+   "colour": "#665c55"
+  },
+  "kitchen-tall": {
+   "id": "kitchen-tall",
+   "section": "kitchen",
+   "alt": "The kitchen from the doorway, fridge on the right",
+   "w": 1720,
+   "h": 3000,
+   "ratio": 0.5733,
+   "focus": "55% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1116,
+     "avif": "/media/p/kitchen-tall-640.avif",
+     "webp": "/media/p/kitchen-tall-640.webp",
+     "avif_kb": 44,
+     "webp_kb": 56
+    },
+    {
+     "w": 1280,
+     "h": 2233,
+     "avif": "/media/p/kitchen-tall-1280.avif",
+     "webp": "/media/p/kitchen-tall-1280.webp",
+     "avif_kb": 122,
+     "webp_kb": 155
+    },
+    {
+     "w": 1720,
+     "h": 3000,
+     "avif": "/media/p/kitchen-tall-1720.avif",
+     "webp": "/media/p/kitchen-tall-1720.webp",
+     "avif_kb": 195,
+     "webp_kb": 230
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAqABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDoIbtvLAKn8qZJNvbArmLTV5fPeOBdyohckuQQAMk1vW00kjxiUjEm0qV+bIIyDnA7VLhYtNMbqE3lIIIQGuHHAPQe59qKoS3aW2vXpwDtYAA/Tiipu+hTdtCjbiI6etv5nkhpGBPBIXy/f1IxTC14v2dLOUS/Z8FZGxxlRxgdcZNYumXs010sUsreWwOQDjtWkkqRXVwpY7FhLAE98UNsmyTGX9s9ufNlvDLNMcuysMnH8qKxRdSyjMjlsetFUloJ7liERq4IUD8KmEgWRmUYypGcetMh+6Pqf5U1z8zf7v8ASm46XJuUHQxnnp2NFSXH+r/GihAf/9k=",
+   "colour": "#6c635a"
+  },
+  "kitchen-stove": {
+   "id": "kitchen-stove",
+   "section": "kitchen",
+   "alt": "Three-burner gas stove under the chimney",
+   "w": 2000,
+   "h": 3000,
+   "ratio": 0.6667,
+   "focus": "55% 70%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 960,
+     "avif": "/media/p/kitchen-stove-640.avif",
+     "webp": "/media/p/kitchen-stove-640.webp",
+     "avif_kb": 42,
+     "webp_kb": 60
+    },
+    {
+     "w": 1280,
+     "h": 1920,
+     "avif": "/media/p/kitchen-stove-1280.avif",
+     "webp": "/media/p/kitchen-stove-1280.webp",
+     "avif_kb": 153,
+     "webp_kb": 243
+    },
+    {
+     "w": 1920,
+     "h": 2880,
+     "avif": "/media/p/kitchen-stove-1920.avif",
+     "webp": "/media/p/kitchen-stove-1920.webp",
+     "avif_kb": 339,
+     "webp_kb": 520
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAkABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkdRu5b2bdICiLwsfp9afpd21jeJMEEgUEbSex64rq9fFvPpyhokMgZAHIG4DPPPWsW4s7C31IIgdoSm75pMbfxxTasNEmu3iXNnbvbyHy3Zgy5xzxwRRVXVntPs0K2oiDBssEJPGO5oqLmiZbkvzcJtCSvyDwpNSQJJPqCyy27pEEKkuuKSbUSkB8rLEe3FZ0mp3MgH7wjHLFeBUXbJ2NyaxgeEqsaAnodtFYtvJOkisJWKjuTnP50VOqKQkRJFOMaZLbBmiiqYIjmdlQ4ooopoTP/9k=",
+   "colour": "#5a5047"
+  },
+  "kitchen-mood": {
+   "id": "kitchen-mood",
+   "section": "kitchen",
+   "alt": "Kitchen counter and kettle in window light",
+   "w": 2400,
+   "h": 3000,
+   "ratio": 0.8,
+   "focus": "35% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 800,
+     "avif": "/media/p/kitchen-mood-640.avif",
+     "webp": "/media/p/kitchen-mood-640.webp",
+     "avif_kb": 27,
+     "webp_kb": 37
+    },
+    {
+     "w": 1280,
+     "h": 1600,
+     "avif": "/media/p/kitchen-mood-1280.avif",
+     "webp": "/media/p/kitchen-mood-1280.webp",
+     "avif_kb": 93,
+     "webp_kb": 135
+    },
+    {
+     "w": 1920,
+     "h": 2400,
+     "avif": "/media/p/kitchen-mood-1920.avif",
+     "webp": "/media/p/kitchen-mood-1920.webp",
+     "avif_kb": 282,
+     "webp_kb": 393
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChY63Z+ddQzRlrTH7gPGGZeOhNQWKadBZSM8izXhA2qUJVAcZ+pxV640Gxje92LMPJhEi/P3wf8Kxl+zqB9lhmkZxtYyMAMgZ4A5ouFjP1GNI7yVIwdoY4JGCR2OKKsa2hXUZQ33gqA/8AfIooAb9vuHZgbmY7xtYlzgj39qu2SyRoWUwykZIw2cHGKxCx2kVMZNlvGwGG7EdaQ0F3I7zyFySxPJoqu7l3Zj1Y5NFMR//Z",
+   "colour": "#403f3e"
+  },
+  "bath-common": {
+   "id": "bath-common",
+   "section": "bathroom",
+   "alt": "The common bathroom: wash basin, mirror and western toilet, grey tiles with a floral band",
+   "w": 962,
+   "h": 1805,
+   "ratio": 0.533,
+   "focus": "50% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1201,
+     "avif": "/media/p/bath-common-640.avif",
+     "webp": "/media/p/bath-common-640.webp",
+     "avif_kb": 40,
+     "webp_kb": 50
+    },
+    {
+     "w": 962,
+     "h": 1805,
+     "avif": "/media/p/bath-common-962.avif",
+     "webp": "/media/p/bath-common-962.webp",
+     "avif_kb": 63,
+     "webp_kb": 76
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAtABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDWsZ2RRgkHsautdJMu18BvXsayLa+s2gSJ9wl3cMFolm+UheR2z3qbFJltrVTkkZorPW6dosM7bQemaKdguZ9vKfKBELMBwWDDj8KGn+d8A7T3HIFV4GOCojIB6MB1qzBsluJN+QpGevPXp70gSIFuj5Dc8g+lFQ3SrHlYwSCP4j0opoDftxp7RBkKbRz8zfzFLPc6fGpIiWRv9leBXE2moS72RgCQPvVPeTSNCBuIye1Ql3Kemw/Ub1XvT5ahEHG0EmiqtvbJdfvWJGOCB3PrRWiIP//Z",
+   "colour": "#807873"
+  },
+  "bath-common-shower": {
+   "id": "bath-common-shower",
+   "section": "bathroom",
+   "alt": "Geyser and shower in the common bathroom",
+   "w": 1080,
+   "h": 1689,
+   "ratio": 0.6394,
+   "focus": "50% 40%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1001,
+     "avif": "/media/p/bath-common-shower-640.avif",
+     "webp": "/media/p/bath-common-shower-640.webp",
+     "avif_kb": 24,
+     "webp_kb": 27
+    },
+    {
+     "w": 1080,
+     "h": 1689,
+     "avif": "/media/p/bath-common-shower-1080.avif",
+     "webp": "/media/p/bath-common-shower-1080.webp",
+     "avif_kb": 42,
+     "webp_kb": 48
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAmABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwB6kEU7y93aorcNISFGSOtXoIi3XgUmMptaeZ2wPWitKYrGmPyAoouBhxXwszKZZfNEhOzC42j0NXrW/EsJaLoWPJrnXCyHDEcc8nFaFtKsMYy1OwrmnJJ1P86KozXGFbG0gDPXpRSA5Nv3suDxzk+9acExEBAGAOlFFUBM0siKS56jBI7iiiigD//Z",
+   "colour": "#777674"
+  },
+  "bath-attached": {
+   "id": "bath-attached",
+   "section": "bathroom",
+   "alt": "The attached bathroom of the Midnight Room: shower and blue wave tiles",
+   "w": 1080,
+   "h": 1152,
+   "ratio": 0.9375,
+   "focus": "50% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 683,
+     "avif": "/media/p/bath-attached-640.avif",
+     "webp": "/media/p/bath-attached-640.webp",
+     "avif_kb": 28,
+     "webp_kb": 32
+    },
+    {
+     "w": 1080,
+     "h": 1152,
+     "avif": "/media/p/bath-attached-1080.avif",
+     "webp": "/media/p/bath-attached-1080.webp",
+     "avif_kb": 48,
+     "webp_kb": 57
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAaABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCxDE+VxIyqCCRgHIx0p9xbOY90Cxl9w++eMd6ht76PaN4ZPdhxUv26337fNTd6ZpWHcbcwptIGKKiubuHB/eLRTSC5gx3Kq+3IBx0GePx/wpTdRhidwzWU5PnMM8DOKaehrZRM7mlNeIQfmorLk+7+FFHKgP/Z",
+   "colour": "#717275"
+  },
+  "bath-attached-wc": {
+   "id": "bath-attached-wc",
+   "section": "bathroom",
+   "alt": "Western toilet in the attached bathroom",
+   "w": 713,
+   "h": 1785,
+   "ratio": 0.3994,
+   "focus": "50% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1602,
+     "avif": "/media/p/bath-attached-wc-640.avif",
+     "webp": "/media/p/bath-attached-wc-640.webp",
+     "avif_kb": 37,
+     "webp_kb": 44
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAA8ABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDporSMD7tFxAqR8ALnjP1qzE/HakuT8q88VmrmpyPiiIeXCQOA2On0oqTxOw8iMA8q/PtRVEm3HqEGPvk/8BP8u9MuNQQx4UMG6jcuPx96xEn45P5sfX35/LmpolaVZCu1VQZOcr+hzmnypEczZn69KGts7Dndy3Y0VW11v9EAMgYZyFA6cUUMuJUWXjlvzqzY3wt5ZVOSskZHHrT9Mu44Iik1nBJIOdzLkmq+qTNIVmS1hiByoKcHH0rWUr6GSXUjvLlli2sfu8Hoc+xoqrcuwtW6c0VElqaRNK3IikLhVJIwc0sqCdmZh945I7ZpiHmnE81u4rczTMu8GyJ19OlFLqf3SfUUVk0Wj//Z",
+   "colour": "#7c787e"
+  },
+  "balcony-washing-machine": {
+   "id": "balcony-washing-machine",
+   "section": "balcony",
+   "alt": "The utility balcony at night, with the washing machine",
+   "w": 1080,
+   "h": 1920,
+   "ratio": 0.5625,
+   "focus": "60% 70%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 1138,
+     "avif": "/media/p/balcony-washing-machine-640.avif",
+     "webp": "/media/p/balcony-washing-machine-640.webp",
+     "avif_kb": 21,
+     "webp_kb": 28
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/p/balcony-washing-machine-1080.avif",
+     "webp": "/media/p/balcony-washing-machine-1080.webp",
+     "avif_kb": 44,
+     "webp_kb": 55
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAArABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgg3r19aXaGyRxVl7J1HBDfpUBjZM5Ug1KaexbTW5NaQI3mNIOEAoqME4FFS0xpo22Ix0qpOhYrsUk57CopJnKnLt+dbEUmI1AxwB2rB3idCfMYckEq8mJwP8AdNFb5k46D8OKKaqvsS6S7nPMcjFaaSYqrYKCWYjJHShvlmdR0HSqlqTHTUtmXjrRVNifWikolOR//9k=",
+   "colour": "#482d1b"
+  },
+  "arrival-balcony": {
+   "id": "arrival-balcony",
+   "section": "arrival",
+   "alt": "The host on the second-floor balcony with a cup of chai",
+   "w": 1800,
+   "h": 1500,
+   "ratio": 1.2,
+   "focus": "55% 50%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 533,
+     "avif": "/media/p/arrival-balcony-640.avif",
+     "webp": "/media/p/arrival-balcony-640.webp",
+     "avif_kb": 22,
+     "webp_kb": 29
+    },
+    {
+     "w": 1280,
+     "h": 1067,
+     "avif": "/media/p/arrival-balcony-1280.avif",
+     "webp": "/media/p/arrival-balcony-1280.webp",
+     "avif_kb": 64,
+     "webp_kb": 81
+    },
+    {
+     "w": 1800,
+     "h": 1500,
+     "avif": "/media/p/arrival-balcony-1800.avif",
+     "webp": "/media/p/arrival-balcony-1800.webp",
+     "avif_kb": 113,
+     "webp_kb": 136
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAUABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBsUz21o7+Xuy4XCZJp8mqMkCSm3IV2K4OcjGOv50yHfNBIittXIJPcVHdw3JsliiieTncex7e/tWLimzVuxI2pTHGLfGTjJzgcZ5NFMIu4oDEsYKvySexwPeirUI2I5u5WUsbWcB2Q/LypwetTxzzyWgYzOGDMMjHYD2oooaQyqLqdtPkkaZi4PB/AUUUVtyqxinuf/9k=",
+   "colour": "#817768"
+  },
+  "arrival-facade": {
+   "id": "arrival-facade",
+   "section": "arrival",
+   "alt": "The building from the front, the host at the balcony rail",
+   "w": 2250,
+   "h": 3000,
+   "ratio": 0.75,
+   "focus": "60% 60%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 853,
+     "avif": "/media/p/arrival-facade-640.avif",
+     "webp": "/media/p/arrival-facade-640.webp",
+     "avif_kb": 37,
+     "webp_kb": 50
+    },
+    {
+     "w": 1280,
+     "h": 1707,
+     "avif": "/media/p/arrival-facade-1280.avif",
+     "webp": "/media/p/arrival-facade-1280.webp",
+     "avif_kb": 112,
+     "webp_kb": 140
+    },
+    {
+     "w": 1920,
+     "h": 2560,
+     "avif": "/media/p/arrival-facade-1920.avif",
+     "webp": "/media/p/arrival-facade-1920.webp",
+     "avif_kb": 210,
+     "webp_kb": 251
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCO2i8wSJg5KHGKnSwzasG8xCrMwz34FMtGkjLuArFUJwM8099SnS3WQwL9/YQWzjgc/rWTkaNCCFV0tjjktnn6UUj3t0VB8lEVujHkH9aKq77AkQWsis/zN8mDkjuMU+RLea0TbdCKPdn7pPPvWRBO8ITcVU52nJ6VOs7m2KQpGY2z82/r2/pQ15icrlu6MawgpdMy9UTHHvRWXNLKFjEnloinau1tx5oraMdNzHnsf//Z",
+   "colour": "#797269"
+  },
+  "arrival-side": {
+   "id": "arrival-side",
+   "section": "arrival",
+   "alt": "The building from the lane side in evening light",
+   "w": 2250,
+   "h": 2460,
+   "ratio": 0.9146,
+   "focus": "50% 45%",
+   "sizes": [
+    {
+     "w": 640,
+     "h": 700,
+     "avif": "/media/p/arrival-side-640.avif",
+     "webp": "/media/p/arrival-side-640.webp",
+     "avif_kb": 39,
+     "webp_kb": 52
+    },
+    {
+     "w": 1280,
+     "h": 1399,
+     "avif": "/media/p/arrival-side-1280.avif",
+     "webp": "/media/p/arrival-side-1280.webp",
+     "avif_kb": 115,
+     "webp_kb": 154
+    },
+    {
+     "w": 1920,
+     "h": 2099,
+     "avif": "/media/p/arrival-side-1920.avif",
+     "webp": "/media/p/arrival-side-1920.webp",
+     "avif_kb": 208,
+     "webp_kb": 269
+    }
+   ],
+   "blur": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAaABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC3fXCWUIJUszHAANVnhe7EbuQNw4XsP8aq21yt7gy7Lh93QZAGeM4q8ty8VvGIRGwbOAePpUzeo6UEokLQ7II1BJ+9z+NFJI88rlyUUHp8vX9aKm5sloc7YyyRzgwyMJOxzwfat6IxT2yiYOsgOSy8EHtkVzIJG3BI6j9K0tHd2iiLMxJ3ZJPXpWs1qc9OWljRMgVwqPuTsaKrf3PoKKnlL5mf/9k=",
+   "colour": "#7b746f"
+  }
+ },
+ "clips": {
+  "hero-skyline": {
+   "id": "hero-skyline",
+   "section": "hero",
+   "seconds": 24.6,
+   "upright": false,
+   "files": [
+    {
+     "tag": "1080",
+     "w": 1920,
+     "h": 1080,
+     "mp4": "/media/v/hero-skyline-1080.mp4",
+     "webm": "/media/v/hero-skyline-1080.webm",
+     "poster": "/media/v/hero-skyline-1080.jpg",
+     "mp4_mb": 6.24,
+     "webm_mb": 6.79
+    },
+    {
+     "tag": "720",
+     "w": 1280,
+     "h": 720,
+     "mp4": "/media/v/hero-skyline-720.mp4",
+     "webm": "/media/v/hero-skyline-720.webm",
+     "poster": "/media/v/hero-skyline-720.jpg",
+     "mp4_mb": 3.12,
+     "webm_mb": 4.01
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 640,
+     "h": 360,
+     "avif": "/media/v/hero-skyline-poster-640.avif",
+     "webp": "/media/v/hero-skyline-poster-640.webp",
+     "avif_kb": 23,
+     "webp_kb": 35
+    },
+    {
+     "w": 960,
+     "h": 540,
+     "avif": "/media/v/hero-skyline-poster-960.avif",
+     "webp": "/media/v/hero-skyline-poster-960.webp",
+     "avif_kb": 47,
+     "webp_kb": 67
+    },
+    {
+     "w": 1280,
+     "h": 720,
+     "avif": "/media/v/hero-skyline-poster-1280.avif",
+     "webp": "/media/v/hero-skyline-poster-1280.webp",
+     "avif_kb": 74,
+     "webp_kb": 103
+    },
+    {
+     "w": 1920,
+     "h": 1080,
+     "avif": "/media/v/hero-skyline-poster-1920.avif",
+     "webp": "/media/v/hero-skyline-poster-1920.webp",
+     "avif_kb": 139,
+     "webp_kb": 186
+    }
+   ]
+  },
+  "hall-wide": {
+   "id": "hall-wide",
+   "section": "hall",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/hall-wide-720.mp4",
+     "webm": "/media/v/hall-wide-720.webm",
+     "poster": "/media/v/hall-wide-720.jpg",
+     "mp4_mb": 0.7,
+     "webm_mb": 0.51
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/hall-wide-poster-360.avif",
+     "webp": "/media/v/hall-wide-poster-360.webp",
+     "avif_kb": 10,
+     "webp_kb": 13
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/hall-wide-poster-540.avif",
+     "webp": "/media/v/hall-wide-poster-540.webp",
+     "avif_kb": 18,
+     "webp_kb": 24
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/hall-wide-poster-720.avif",
+     "webp": "/media/v/hall-wide-poster-720.webp",
+     "avif_kb": 28,
+     "webp_kb": 35
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/hall-wide-poster-1080.avif",
+     "webp": "/media/v/hall-wide-poster-1080.webp",
+     "avif_kb": 52,
+     "webp_kb": 62
+    }
+   ]
+  },
+  "hall-from-dining": {
+   "id": "hall-from-dining",
+   "section": "hall",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/hall-from-dining-720.mp4",
+     "webm": "/media/v/hall-from-dining-720.webm",
+     "poster": "/media/v/hall-from-dining-720.jpg",
+     "mp4_mb": 0.68,
+     "webm_mb": 0.45
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/hall-from-dining-poster-360.avif",
+     "webp": "/media/v/hall-from-dining-poster-360.webp",
+     "avif_kb": 10,
+     "webp_kb": 13
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/hall-from-dining-poster-540.avif",
+     "webp": "/media/v/hall-from-dining-poster-540.webp",
+     "avif_kb": 18,
+     "webp_kb": 23
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/hall-from-dining-poster-720.avif",
+     "webp": "/media/v/hall-from-dining-poster-720.webp",
+     "avif_kb": 27,
+     "webp_kb": 33
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/hall-from-dining-poster-1080.avif",
+     "webp": "/media/v/hall-from-dining-poster-1080.webp",
+     "avif_kb": 50,
+     "webp_kb": 57
+    }
+   ]
+  },
+  "hall-tv-wall": {
+   "id": "hall-tv-wall",
+   "section": "hall",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/hall-tv-wall-720.mp4",
+     "webm": "/media/v/hall-tv-wall-720.webm",
+     "poster": "/media/v/hall-tv-wall-720.jpg",
+     "mp4_mb": 0.78,
+     "webm_mb": 0.57
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/hall-tv-wall-poster-360.avif",
+     "webp": "/media/v/hall-tv-wall-poster-360.webp",
+     "avif_kb": 10,
+     "webp_kb": 13
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/hall-tv-wall-poster-540.avif",
+     "webp": "/media/v/hall-tv-wall-poster-540.webp",
+     "avif_kb": 20,
+     "webp_kb": 23
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/hall-tv-wall-poster-720.avif",
+     "webp": "/media/v/hall-tv-wall-poster-720.webp",
+     "avif_kb": 31,
+     "webp_kb": 35
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/hall-tv-wall-poster-1080.avif",
+     "webp": "/media/v/hall-tv-wall-poster-1080.webp",
+     "avif_kb": 62,
+     "webp_kb": 65
+    }
+   ]
+  },
+  "hall-chandelier": {
+   "id": "hall-chandelier",
+   "section": "hall",
+   "seconds": 6.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/hall-chandelier-720.mp4",
+     "webm": "/media/v/hall-chandelier-720.webm",
+     "poster": "/media/v/hall-chandelier-720.jpg",
+     "mp4_mb": 1.67,
+     "webm_mb": 1.79
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/hall-chandelier-poster-360.avif",
+     "webp": "/media/v/hall-chandelier-poster-360.webp",
+     "avif_kb": 14,
+     "webp_kb": 21
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/hall-chandelier-poster-540.avif",
+     "webp": "/media/v/hall-chandelier-poster-540.webp",
+     "avif_kb": 26,
+     "webp_kb": 36
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/hall-chandelier-poster-720.avif",
+     "webp": "/media/v/hall-chandelier-poster-720.webp",
+     "avif_kb": 39,
+     "webp_kb": 53
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/hall-chandelier-poster-1080.avif",
+     "webp": "/media/v/hall-chandelier-poster-1080.webp",
+     "avif_kb": 72,
+     "webp_kb": 94
+    }
+   ]
+  },
+  "hall-sofa": {
+   "id": "hall-sofa",
+   "section": "hall",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/hall-sofa-720.mp4",
+     "webm": "/media/v/hall-sofa-720.webm",
+     "poster": "/media/v/hall-sofa-720.jpg",
+     "mp4_mb": 0.74,
+     "webm_mb": 0.5
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/hall-sofa-poster-360.avif",
+     "webp": "/media/v/hall-sofa-poster-360.webp",
+     "avif_kb": 10,
+     "webp_kb": 12
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/hall-sofa-poster-540.avif",
+     "webp": "/media/v/hall-sofa-poster-540.webp",
+     "avif_kb": 17,
+     "webp_kb": 21
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/hall-sofa-poster-720.avif",
+     "webp": "/media/v/hall-sofa-poster-720.webp",
+     "avif_kb": 26,
+     "webp_kb": 31
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/hall-sofa-poster-1080.avif",
+     "webp": "/media/v/hall-sofa-poster-1080.webp",
+     "avif_kb": 50,
+     "webp_kb": 55
+    }
+   ]
+  },
+  "dining-mandir": {
+   "id": "dining-mandir",
+   "section": "dining",
+   "seconds": 6.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/dining-mandir-720.mp4",
+     "webm": "/media/v/dining-mandir-720.webm",
+     "poster": "/media/v/dining-mandir-720.jpg",
+     "mp4_mb": 0.63,
+     "webm_mb": 0.52
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/dining-mandir-poster-360.avif",
+     "webp": "/media/v/dining-mandir-poster-360.webp",
+     "avif_kb": 9,
+     "webp_kb": 12
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/dining-mandir-poster-540.avif",
+     "webp": "/media/v/dining-mandir-poster-540.webp",
+     "avif_kb": 18,
+     "webp_kb": 22
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/dining-mandir-poster-720.avif",
+     "webp": "/media/v/dining-mandir-poster-720.webp",
+     "avif_kb": 27,
+     "webp_kb": 31
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/dining-mandir-poster-1080.avif",
+     "webp": "/media/v/dining-mandir-poster-1080.webp",
+     "avif_kb": 55,
+     "webp_kb": 58
+    }
+   ]
+  },
+  "mandir-close": {
+   "id": "mandir-close",
+   "section": "dining",
+   "seconds": 6.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/mandir-close-720.mp4",
+     "webm": "/media/v/mandir-close-720.webm",
+     "poster": "/media/v/mandir-close-720.jpg",
+     "mp4_mb": 1.04,
+     "webm_mb": 0.94
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/mandir-close-poster-360.avif",
+     "webp": "/media/v/mandir-close-poster-360.webp",
+     "avif_kb": 18,
+     "webp_kb": 28
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/mandir-close-poster-540.avif",
+     "webp": "/media/v/mandir-close-poster-540.webp",
+     "avif_kb": 33,
+     "webp_kb": 49
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/mandir-close-poster-720.avif",
+     "webp": "/media/v/mandir-close-poster-720.webp",
+     "avif_kb": 48,
+     "webp_kb": 71
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/mandir-close-poster-1080.avif",
+     "webp": "/media/v/mandir-close-poster-1080.webp",
+     "avif_kb": 82,
+     "webp_kb": 116
+    }
+   ]
+  },
+  "walk-entry": {
+   "id": "walk-entry",
+   "section": "tour",
+   "seconds": 8.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-entry-720.mp4",
+     "webm": "/media/v/walk-entry-720.webm",
+     "poster": "/media/v/walk-entry-720.jpg",
+     "mp4_mb": 0.83,
+     "webm_mb": 0.49
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-entry-poster-360.avif",
+     "webp": "/media/v/walk-entry-poster-360.webp",
+     "avif_kb": 6,
+     "webp_kb": 7
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-entry-poster-540.avif",
+     "webp": "/media/v/walk-entry-poster-540.webp",
+     "avif_kb": 11,
+     "webp_kb": 12
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-entry-poster-720.avif",
+     "webp": "/media/v/walk-entry-poster-720.webp",
+     "avif_kb": 16,
+     "webp_kb": 18
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-entry-poster-1080.avif",
+     "webp": "/media/v/walk-entry-poster-1080.webp",
+     "avif_kb": 35,
+     "webp_kb": 35
+    }
+   ]
+  },
+  "walk-to-teal": {
+   "id": "walk-to-teal",
+   "section": "tour",
+   "seconds": 8.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-to-teal-720.mp4",
+     "webm": "/media/v/walk-to-teal-720.webm",
+     "poster": "/media/v/walk-to-teal-720.jpg",
+     "mp4_mb": 0.9,
+     "webm_mb": 0.61
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-to-teal-poster-360.avif",
+     "webp": "/media/v/walk-to-teal-poster-360.webp",
+     "avif_kb": 8,
+     "webp_kb": 12
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-to-teal-poster-540.avif",
+     "webp": "/media/v/walk-to-teal-poster-540.webp",
+     "avif_kb": 14,
+     "webp_kb": 21
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-to-teal-poster-720.avif",
+     "webp": "/media/v/walk-to-teal-poster-720.webp",
+     "avif_kb": 23,
+     "webp_kb": 31
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-to-teal-poster-1080.avif",
+     "webp": "/media/v/walk-to-teal-poster-1080.webp",
+     "avif_kb": 48,
+     "webp_kb": 62
+    }
+   ]
+  },
+  "walk-to-lamp": {
+   "id": "walk-to-lamp",
+   "section": "tour",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-to-lamp-720.mp4",
+     "webm": "/media/v/walk-to-lamp-720.webm",
+     "poster": "/media/v/walk-to-lamp-720.jpg",
+     "mp4_mb": 0.88,
+     "webm_mb": 0.68
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-to-lamp-poster-360.avif",
+     "webp": "/media/v/walk-to-lamp-poster-360.webp",
+     "avif_kb": 7,
+     "webp_kb": 8
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-to-lamp-poster-540.avif",
+     "webp": "/media/v/walk-to-lamp-poster-540.webp",
+     "avif_kb": 14,
+     "webp_kb": 16
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-to-lamp-poster-720.avif",
+     "webp": "/media/v/walk-to-lamp-poster-720.webp",
+     "avif_kb": 23,
+     "webp_kb": 26
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-to-lamp-poster-1080.avif",
+     "webp": "/media/v/walk-to-lamp-poster-1080.webp",
+     "avif_kb": 52,
+     "webp_kb": 55
+    }
+   ]
+  },
+  "walk-to-midnight": {
+   "id": "walk-to-midnight",
+   "section": "tour",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-to-midnight-720.mp4",
+     "webm": "/media/v/walk-to-midnight-720.webm",
+     "poster": "/media/v/walk-to-midnight-720.jpg",
+     "mp4_mb": 0.9,
+     "webm_mb": 0.6
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-to-midnight-poster-360.avif",
+     "webp": "/media/v/walk-to-midnight-poster-360.webp",
+     "avif_kb": 5,
+     "webp_kb": 7
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-to-midnight-poster-540.avif",
+     "webp": "/media/v/walk-to-midnight-poster-540.webp",
+     "avif_kb": 9,
+     "webp_kb": 12
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-to-midnight-poster-720.avif",
+     "webp": "/media/v/walk-to-midnight-poster-720.webp",
+     "avif_kb": 16,
+     "webp_kb": 20
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-to-midnight-poster-1080.avif",
+     "webp": "/media/v/walk-to-midnight-poster-1080.webp",
+     "avif_kb": 37,
+     "webp_kb": 41
+    }
+   ]
+  },
+  "walk-to-balcony": {
+   "id": "walk-to-balcony",
+   "section": "tour",
+   "seconds": 9.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-to-balcony-720.mp4",
+     "webm": "/media/v/walk-to-balcony-720.webm",
+     "poster": "/media/v/walk-to-balcony-720.jpg",
+     "mp4_mb": 0.85,
+     "webm_mb": 0.34
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-to-balcony-poster-360.avif",
+     "webp": "/media/v/walk-to-balcony-poster-360.webp",
+     "avif_kb": 3,
+     "webp_kb": 4
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-to-balcony-poster-540.avif",
+     "webp": "/media/v/walk-to-balcony-poster-540.webp",
+     "avif_kb": 7,
+     "webp_kb": 7
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-to-balcony-poster-720.avif",
+     "webp": "/media/v/walk-to-balcony-poster-720.webp",
+     "avif_kb": 12,
+     "webp_kb": 13
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-to-balcony-poster-1080.avif",
+     "webp": "/media/v/walk-to-balcony-poster-1080.webp",
+     "avif_kb": 36,
+     "webp_kb": 35
+    }
+   ]
+  },
+  "walk-balcony-to-teal": {
+   "id": "walk-balcony-to-teal",
+   "section": "tour",
+   "seconds": 9.5,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-balcony-to-teal-720.mp4",
+     "webm": "/media/v/walk-balcony-to-teal-720.webm",
+     "poster": "/media/v/walk-balcony-to-teal-720.jpg",
+     "mp4_mb": 0.67,
+     "webm_mb": 0.35
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-balcony-to-teal-poster-360.avif",
+     "webp": "/media/v/walk-balcony-to-teal-poster-360.webp",
+     "avif_kb": 5,
+     "webp_kb": 5
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-balcony-to-teal-poster-540.avif",
+     "webp": "/media/v/walk-balcony-to-teal-poster-540.webp",
+     "avif_kb": 9,
+     "webp_kb": 10
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-balcony-to-teal-poster-720.avif",
+     "webp": "/media/v/walk-balcony-to-teal-poster-720.webp",
+     "avif_kb": 16,
+     "webp_kb": 18
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-balcony-to-teal-poster-1080.avif",
+     "webp": "/media/v/walk-balcony-to-teal-poster-1080.webp",
+     "avif_kb": 44,
+     "webp_kb": 42
+    }
+   ]
+  },
+  "walk-to-kitchen": {
+   "id": "walk-to-kitchen",
+   "section": "tour",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/walk-to-kitchen-720.mp4",
+     "webm": "/media/v/walk-to-kitchen-720.webm",
+     "poster": "/media/v/walk-to-kitchen-720.jpg",
+     "mp4_mb": 0.97,
+     "webm_mb": 0.71
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/walk-to-kitchen-poster-360.avif",
+     "webp": "/media/v/walk-to-kitchen-poster-360.webp",
+     "avif_kb": 8,
+     "webp_kb": 9
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/walk-to-kitchen-poster-540.avif",
+     "webp": "/media/v/walk-to-kitchen-poster-540.webp",
+     "avif_kb": 15,
+     "webp_kb": 17
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/walk-to-kitchen-poster-720.avif",
+     "webp": "/media/v/walk-to-kitchen-poster-720.webp",
+     "avif_kb": 25,
+     "webp_kb": 27
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/walk-to-kitchen-poster-1080.avif",
+     "webp": "/media/v/walk-to-kitchen-poster-1080.webp",
+     "avif_kb": 54,
+     "webp_kb": 55
+    }
+   ]
+  },
+  "teal-day": {
+   "id": "teal-day",
+   "section": "room1",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/teal-day-720.mp4",
+     "webm": "/media/v/teal-day-720.webm",
+     "poster": "/media/v/teal-day-720.jpg",
+     "mp4_mb": 0.87,
+     "webm_mb": 0.72
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/teal-day-poster-360.avif",
+     "webp": "/media/v/teal-day-poster-360.webp",
+     "avif_kb": 10,
+     "webp_kb": 16
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/teal-day-poster-540.avif",
+     "webp": "/media/v/teal-day-poster-540.webp",
+     "avif_kb": 20,
+     "webp_kb": 28
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/teal-day-poster-720.avif",
+     "webp": "/media/v/teal-day-poster-720.webp",
+     "avif_kb": 32,
+     "webp_kb": 42
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/teal-day-poster-1080.avif",
+     "webp": "/media/v/teal-day-poster-1080.webp",
+     "avif_kb": 64,
+     "webp_kb": 76
+    }
+   ]
+  },
+  "teal-night": {
+   "id": "teal-night",
+   "section": "room1",
+   "seconds": 9.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/teal-night-720.mp4",
+     "webm": "/media/v/teal-night-720.webm",
+     "poster": "/media/v/teal-night-720.jpg",
+     "mp4_mb": 0.87,
+     "webm_mb": 0.44
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/teal-night-poster-360.avif",
+     "webp": "/media/v/teal-night-poster-360.webp",
+     "avif_kb": 8,
+     "webp_kb": 10
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/teal-night-poster-540.avif",
+     "webp": "/media/v/teal-night-poster-540.webp",
+     "avif_kb": 15,
+     "webp_kb": 19
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/teal-night-poster-720.avif",
+     "webp": "/media/v/teal-night-poster-720.webp",
+     "avif_kb": 25,
+     "webp_kb": 29
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/teal-night-poster-1080.avif",
+     "webp": "/media/v/teal-night-poster-1080.webp",
+     "avif_kb": 53,
+     "webp_kb": 62
+    }
+   ]
+  },
+  "lamp-day": {
+   "id": "lamp-day",
+   "section": "room2",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/lamp-day-720.mp4",
+     "webm": "/media/v/lamp-day-720.webm",
+     "poster": "/media/v/lamp-day-720.jpg",
+     "mp4_mb": 0.88,
+     "webm_mb": 0.75
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/lamp-day-poster-360.avif",
+     "webp": "/media/v/lamp-day-poster-360.webp",
+     "avif_kb": 9,
+     "webp_kb": 12
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/lamp-day-poster-540.avif",
+     "webp": "/media/v/lamp-day-poster-540.webp",
+     "avif_kb": 18,
+     "webp_kb": 23
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/lamp-day-poster-720.avif",
+     "webp": "/media/v/lamp-day-poster-720.webp",
+     "avif_kb": 28,
+     "webp_kb": 34
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/lamp-day-poster-1080.avif",
+     "webp": "/media/v/lamp-day-poster-1080.webp",
+     "avif_kb": 57,
+     "webp_kb": 66
+    }
+   ]
+  },
+  "lamp-night": {
+   "id": "lamp-night",
+   "section": "room2",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/lamp-night-720.mp4",
+     "webm": "/media/v/lamp-night-720.webm",
+     "poster": "/media/v/lamp-night-720.jpg",
+     "mp4_mb": 0.6,
+     "webm_mb": 0.27
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/lamp-night-poster-360.avif",
+     "webp": "/media/v/lamp-night-poster-360.webp",
+     "avif_kb": 7,
+     "webp_kb": 7
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/lamp-night-poster-540.avif",
+     "webp": "/media/v/lamp-night-poster-540.webp",
+     "avif_kb": 13,
+     "webp_kb": 14
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/lamp-night-poster-720.avif",
+     "webp": "/media/v/lamp-night-poster-720.webp",
+     "avif_kb": 22,
+     "webp_kb": 27
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/lamp-night-poster-1080.avif",
+     "webp": "/media/v/lamp-night-poster-1080.webp",
+     "avif_kb": 62,
+     "webp_kb": 63
+    }
+   ]
+  },
+  "midnight-lamp": {
+   "id": "midnight-lamp",
+   "section": "room3",
+   "seconds": 7.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/midnight-lamp-720.mp4",
+     "webm": "/media/v/midnight-lamp-720.webm",
+     "poster": "/media/v/midnight-lamp-720.jpg",
+     "mp4_mb": 0.97,
+     "webm_mb": 1.04
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/midnight-lamp-poster-360.avif",
+     "webp": "/media/v/midnight-lamp-poster-360.webp",
+     "avif_kb": 13,
+     "webp_kb": 18
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/midnight-lamp-poster-540.avif",
+     "webp": "/media/v/midnight-lamp-poster-540.webp",
+     "avif_kb": 22,
+     "webp_kb": 31
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/midnight-lamp-poster-720.avif",
+     "webp": "/media/v/midnight-lamp-poster-720.webp",
+     "avif_kb": 33,
+     "webp_kb": 46
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/midnight-lamp-poster-1080.avif",
+     "webp": "/media/v/midnight-lamp-poster-1080.webp",
+     "avif_kb": 65,
+     "webp_kb": 86
+    }
+   ]
+  },
+  "midnight-bed": {
+   "id": "midnight-bed",
+   "section": "room3",
+   "seconds": 6.5,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/midnight-bed-720.mp4",
+     "webm": "/media/v/midnight-bed-720.webm",
+     "poster": "/media/v/midnight-bed-720.jpg",
+     "mp4_mb": 1.16,
+     "webm_mb": 1.01
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/midnight-bed-poster-360.avif",
+     "webp": "/media/v/midnight-bed-poster-360.webp",
+     "avif_kb": 12,
+     "webp_kb": 17
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/midnight-bed-poster-540.avif",
+     "webp": "/media/v/midnight-bed-poster-540.webp",
+     "avif_kb": 20,
+     "webp_kb": 28
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/midnight-bed-poster-720.avif",
+     "webp": "/media/v/midnight-bed-poster-720.webp",
+     "avif_kb": 31,
+     "webp_kb": 42
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/midnight-bed-poster-1080.avif",
+     "webp": "/media/v/midnight-bed-poster-1080.webp",
+     "avif_kb": 68,
+     "webp_kb": 84
+    }
+   ]
+  },
+  "kitchen-stove": {
+   "id": "kitchen-stove",
+   "section": "kitchen",
+   "seconds": 8.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/kitchen-stove-720.mp4",
+     "webm": "/media/v/kitchen-stove-720.webm",
+     "poster": "/media/v/kitchen-stove-720.jpg",
+     "mp4_mb": 1.01,
+     "webm_mb": 0.73
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/kitchen-stove-poster-360.avif",
+     "webp": "/media/v/kitchen-stove-poster-360.webp",
+     "avif_kb": 11,
+     "webp_kb": 14
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/kitchen-stove-poster-540.avif",
+     "webp": "/media/v/kitchen-stove-poster-540.webp",
+     "avif_kb": 21,
+     "webp_kb": 25
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/kitchen-stove-poster-720.avif",
+     "webp": "/media/v/kitchen-stove-poster-720.webp",
+     "avif_kb": 32,
+     "webp_kb": 38
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/kitchen-stove-poster-1080.avif",
+     "webp": "/media/v/kitchen-stove-poster-1080.webp",
+     "avif_kb": 62,
+     "webp_kb": 71
+    }
+   ]
+  },
+  "bath-shower-geyser": {
+   "id": "bath-shower-geyser",
+   "section": "bathroom",
+   "seconds": 9.0,
+   "upright": true,
+   "files": [
+    {
+     "tag": "720",
+     "w": 720,
+     "h": 1280,
+     "mp4": "/media/v/bath-shower-geyser-720.mp4",
+     "webm": "/media/v/bath-shower-geyser-720.webm",
+     "poster": "/media/v/bath-shower-geyser-720.jpg",
+     "mp4_mb": 1.3,
+     "webm_mb": 0.8
+    }
+   ],
+   "scrub": [],
+   "poster": [
+    {
+     "w": 360,
+     "h": 640,
+     "avif": "/media/v/bath-shower-geyser-poster-360.avif",
+     "webp": "/media/v/bath-shower-geyser-poster-360.webp",
+     "avif_kb": 12,
+     "webp_kb": 15
+    },
+    {
+     "w": 540,
+     "h": 960,
+     "avif": "/media/v/bath-shower-geyser-poster-540.avif",
+     "webp": "/media/v/bath-shower-geyser-poster-540.webp",
+     "avif_kb": 24,
+     "webp_kb": 27
+    },
+    {
+     "w": 720,
+     "h": 1280,
+     "avif": "/media/v/bath-shower-geyser-poster-720.avif",
+     "webp": "/media/v/bath-shower-geyser-poster-720.webp",
+     "avif_kb": 37,
+     "webp_kb": 42
+    },
+    {
+     "w": 1080,
+     "h": 1920,
+     "avif": "/media/v/bath-shower-geyser-poster-1080.avif",
+     "webp": "/media/v/bath-shower-geyser-poster-1080.webp",
+     "avif_kb": 66,
+     "webp_kb": 72
+    }
+   ]
+  }
+ }
+}
