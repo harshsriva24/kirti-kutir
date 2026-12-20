@@ -11,6 +11,8 @@
  */
 const nextConfig = {
   output: "export",
+  // Set only when the site lives under a sub-path, such as GitHub Pages (/kirti-kutir).
+  basePath: process.env.PAGES_BASE_PATH || "",
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,

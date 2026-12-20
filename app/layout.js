@@ -28,7 +28,7 @@ const station = distance("Banaras Railway Station (BSBS)");
 const assi = distance("Assi Ghat");
 
 export const metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(new URL(SITE_URL).origin),
   // Google shows about 60 characters of the title and about 155 of the description, and cuts the
   // rest off mid-sentence. Both are kept inside those limits so the whole thing is readable in
   // the search result, with the words people actually search for (Varanasi, homestay, the
@@ -38,7 +38,7 @@ export const metadata = {
     `A family-run homestay ${station.minutes} minutes by road from Banaras Station. ` +
     `The whole 3BHK for up to ${FLAGSHIP.guests_max} guests, or one quiet room. ` +
     `Guest favourite on Airbnb, rated ${ratingText(FLAGSHIP.rating)}.`,
-  alternates: { canonical: "/" },
+  alternates: { canonical: SITE_URL + "/" },
   openGraph: {
     title: "Kirti Kutir, Varanasi",
     description: `Come home to quiet. A 3-bedroom homestay, ${station.minutes} minutes from Banaras Station. Rated ${ratingText(FLAGSHIP.rating)} on Airbnb.`,

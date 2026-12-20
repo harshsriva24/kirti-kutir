@@ -41,7 +41,7 @@ may share the kitchen with other guests. Every bedroom locks.
 
 ## Questions guests ask
 
-Answered in full at http://localhost:4180/#faq
+Answered in full at https://harshsriva24.github.io/kirti-kutir/#faq
 
 - How far is Kirti Kutir from Banaras Railway Station?
 - How do I get here from the airport?
