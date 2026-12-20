@@ -57,10 +57,16 @@ export default function Hero() {
         </ul>
 
         <div className="kk-fade mt-7 flex flex-wrap gap-3" style={{ "--i": 2 }}>
+          <a
+            href="#plan"
+            className="inline-flex h-12 items-center rounded-full bg-marigold px-7 text-[15px] font-semibold text-night transition-colors duration-200 hover:bg-glow"
+          >
+            Plan your trip
+          </a>
           <BookButton
             href={FLAGSHIP.url}
             from="hero"
-            className="inline-flex h-12 items-center rounded-full bg-marigold px-7 text-[15px] font-semibold text-night transition-colors duration-200 hover:bg-glow"
+            className="inline-flex h-12 items-center rounded-full border border-cream/30 bg-night/30 px-7 text-[15px] font-medium text-cream backdrop-blur-sm transition-colors hover:border-cream/60 hover:bg-night/50"
           >
             {c.book}
           </BookButton>

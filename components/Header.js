@@ -21,6 +21,9 @@ export default function Header() {
           <img src="/logo.svg" alt="" width={55} height={36} className="kk-topbar-logo w-auto" />
         </a>
         <SoundToggle />
+        <a href="#plan" className="ml-3 flex h-10 items-center whitespace-nowrap rounded-full border border-marigold px-4 text-sm font-semibold text-marigold hover:bg-marigold hover:text-night">
+          Plan your trip
+        </a>
       </div>
     </header>
   );

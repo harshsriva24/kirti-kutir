@@ -11,6 +11,8 @@ import Faq from "@/components/Faq";
 import Reviews from "@/components/Reviews";
 import Location from "@/components/Location";
 import ChooseStay from "@/components/ChooseStay";
+import TripPlanner from "@/components/TripPlanner";
+import ScootyBooking from "@/components/ScootyBooking";
 import FinalCall from "@/components/FinalCall";
 import Footer from "@/components/Footer";
 
@@ -18,6 +20,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <TripPlanner />
       <Arrival />
       <Tour />
       <Rooms />
@@ -27,6 +30,7 @@ export default function Home() {
       <Reviews />
       <Location />
       <ChooseStay />
+      <ScootyBooking />
       <FinalCall />
       <Footer />
     </>
